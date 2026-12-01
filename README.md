@@ -52,16 +52,15 @@
 
 ## 📊 Estatísticas no GitHub
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lfernandozzz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais usadas" />
-    </td>
-    <td align="center">
-      <img height="170" src="https://github-readme-stats.vercel.app/api?username=lfernandozzz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-    </td>
-  </tr>
-</table>
+## 📊 Estatísticas no GitHub
+
+<div align="center">
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lfernandozzz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais usadas" />
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lfernandozzz&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+
+</div>
 
 <!-- RODAPÉ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58A6FF&height=40&section=footer" width="100%" alt="" />
