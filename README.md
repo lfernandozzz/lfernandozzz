@@ -52,13 +52,11 @@
 
 ## 📊 Estatísticas no GitHub
 
-## 📊 Estatísticas no GitHub
-
 <div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lfernandozzz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais usadas" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=lfernandozzz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais usadas" />
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lfernandozzz&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=lfernandozzz&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
 
 </div>
 
